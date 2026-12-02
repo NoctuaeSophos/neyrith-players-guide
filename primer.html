@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neyrith: a primer for playtesters</title>
+<style>
+  :root {
+    --bg: #14161a;
+    --panel: #1c1f25;
+    --ink: #d9d4c7;
+    --muted: #9a9486;
+    --accent: #b9a15e;
+    --accent-dim: #6f6239;
+    --rule: #2c3038;
+    --note: #232733;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+  header { text-align: center; padding: 2.5rem 0 1.5rem; border-bottom: 1px solid var(--rule); }
+  header h1 { font-size: 2.6rem; letter-spacing: 0.08em; margin: 0; color: var(--accent); font-weight: normal; }
+  header p.sub { color: var(--muted); margin: 0.4rem 0 0; font-style: italic; }
+  header p.system { color: var(--ink); margin: 0.9rem 0 0; font-size: 0.95rem; letter-spacing: 0.03em; }
+  .draft { display: inline-block; margin-top: 1rem; padding: 0.2rem 0.7rem; border: 1px solid var(--accent-dim); color: var(--accent); font-size: 0.8rem; letter-spacing: 0.15em; text-transform: uppercase; }
+  nav { background: var(--panel); border: 1px solid var(--rule); padding: 1rem 1.25rem; margin: 2rem 0; }
+  nav strong { color: var(--accent); font-weight: normal; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.85rem; }
+  nav ol { margin: 0.5rem 0 0; padding-left: 1.3rem; display: grid; grid-template-rows: repeat(8, auto); grid-auto-flow: column; column-gap: 3.3rem; }
+  nav a { color: var(--ink); text-decoration: none; }
+  nav a:hover { color: var(--accent); }
+  h2 { color: var(--accent); font-weight: normal; letter-spacing: 0.05em; border-bottom: 1px solid var(--rule); padding-bottom: 0.3rem; margin-top: 3rem; }
+  h3 { color: var(--ink); font-weight: normal; font-style: italic; margin-bottom: 0.3rem; margin-top: 1.8rem; }
+  a { color: var(--accent); }
+  .lead { font-size: 1.1rem; font-style: italic; color: #e6e0d2; }
+  .note { background: var(--note); border-left: 3px solid var(--accent-dim); padding: 0.7rem 1rem; margin: 1rem 0; font-size: 0.95rem; }
+  .gm { color: var(--muted); font-size: 0.9rem; font-style: italic; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.45rem 0.6rem; border-bottom: 1px solid var(--rule); }
+  th { color: var(--accent); font-weight: normal; letter-spacing: 0.05em; }
+  ul { padding-left: 1.3rem; }
+  li { margin: 0.25rem 0; }
+  footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; text-align: center; }
+  @media (max-width: 640px) { nav ol { display: block; } header h1 { font-size: 2rem; } }
+</style>
+</head>
+<body>
+<!-- PRIMER: a short, setting-only read for playtesters. It's built from the Player's Guide's background sections
+     (The Silent Kingdom, Tone, Where You Begin, The Region, Powers of the Mind and Body, Faith and the Gods).
+     Keep it in step with index.html: when any of those sections changes, update this page too. Player-safe text only. -->
+<div class="wrap">
+<header>
+  <h1>NEYRITH</h1>
+  <p class="sub">A five-minute primer for playtesters</p>
+</header>
+
+<p class="lead">Behind its high walls, Neyrith was the greatest civilization in the world: the heart of psionics, years ahead of everyone else. Then, one day, every person inside it was gone.</p>
+
+<h2>The Silent Kingdom</h2>
+<p>Neyrith was a human kingdom, closed off behind walls that ringed its whole territory. It traded a little and shared knowledge now and then, but on its own terms, and few outsiders ever saw much of the inside. What they heard of was remarkable: streets lit by glowing crystals, machines that worked without horses or hands, healers who could mend what no one else could.</p>
+<p>Because Neyrith kept to itself, it took time for anyone to notice it had gone silent. When people finally went to look, they found the kingdom intact and empty. No bodies, no battle, no plague. Just homes, workshops and roads, and none of the people. It happened less than a year ago, and people outside the walls call it simply <strong>the Day</strong>.</p>
+<p>Humans are rare in the world now; whatever happened to Neyrith took most of them with it. At first the borders were a free-for-all, and fortune-seekers wandered in and out. Then an elven empire began marching to claim the kingdom, and every other neighbour mobilised to stop it getting there first. Now blockades ring Neyrith, and getting in means getting past an army.</p>
+<p><em>Nobody knows what happened. Your characters won't be told either; they'll have to find out.</em></p>
+
+<h2>Where You Begin</h2>
+<p>Outside one of Neyrith's great gates sits <strong>Gatewater</strong>, a shanty town that grew up during the free-for-all: soldiers, stranded fortune-seekers, relic scavengers, refugees and smugglers, crowded together. The half-giant army of <strong>Freemarch</strong> closed the gate but couldn't clear out the town. Everyone in Gatewater wants something from the other side of the wall.</p>
+<p>Freemarch doesn't outlaw psionics, but it doesn't trust it. Use mind-powers too openly and you may be run out of town, and people who make a show of that kind of power sometimes go missing. Psionic folk keep a low profile until they're past the wall.</p>
+
+<h2>The Neighbours</h2>
+<ul>
+  <li><strong>Freemarch:</strong> the half-giant kingdom holding this border. Long ago the half-giants served Neyrith, until Neyrith simply let them go, and they've wondered why, and waited for the catch, ever since. Its council government is far steadier than outsiders expect.</li>
+  <li><strong>The elven empire:</strong> distant and expansionist, with power from <em>akasha</em>. It conquered the dromite hive-cities in its path to reach Neyrith, and its march is why the blockades went up.</li>
+  <li><strong>The dromites:</strong> insect-like people whose hive-cities now live under elven occupation. Their refugees and stories have reached Gatewater.</li>
+  <li><strong>The ophiduans:</strong> a psionically gifted snake-folk kingdom, ranked by talent, sending relic-hunting expeditions rather than armies.</li>
+  <li><strong>The gnomish merchant league:</strong> trading houses everywhere. The blockade hurts business, and they're widely suspected of funding much of what slips through it. They work closely with the <strong>maenads</strong>, whose island sailors carry much of the region's sea trade.</li>
+  <li><strong>The xeph:</strong> no kingdom of their own; quick, clannish freelancers. Many of the region's smugglers are xeph.</li>
+  <li><strong>The halfling church:</strong> a halfling kingdom devoted to the Hearthfather, the world's greatest faith.</li>
+  <li><strong>The dwarves:</strong> far away, but small groups have been seen travelling toward the silent kingdom, saying something is wrong with the Sleeping Goddess and that she must not wake.</li>
+  <li><strong>The scholars:</strong> a faction across several kingdoms, very interested in what Neyrith knew.</li>
+</ul>
+
+<h2>Powers of the Mind and Body</h2>
+<p>There are no wizards, sorcerers or witches in this world. Instead:</p>
+<ul>
+  <li><strong>Psionics:</strong> the power of the mind, the most widespread supernatural power in the region. Neyrith was its centre and greatest master.</li>
+  <li><strong>The martial disciplines:</strong> fighting traditions passed down in schools, orders and lineages, as much a part of the world's cultures as its faiths.</li>
+  <li><strong>Akasha:</strong> veilweaving, the power of the elven empire, and strongly associated with it.</li>
+  <li><strong>Divine magic:</strong> clerics cast spells in the name of their gods.</li>
+</ul>
+
+<h2>Faith</h2>
+<p><strong>The Hearthfather</strong>, god of the halfling church, is the most widely worshipped god in the world. He covers nearly all of everyday life: hospitality, safe travel, oaths and harvests. His faithful keep the hearth open, keep their word, share the harvest, and harm no one under their roof. Breaking hospitality from inside is the worst sin there is. Many smaller gods are worshipped elsewhere.</p>
+<p><strong>The Sleeping Goddess</strong> is a name almost everyone has heard, and what it means depends on who you ask. The halfling church treats her as a natural phenomenon to be understood, not worshipped, and calls worshipping her heresy. The dwarves speak of her as something that must not wake. For others she's a folk saying, a philosophy, an old superstition, or the name of a martial discipline.</p>
+
+<h2>Tone</h2>
+<p>This is a story about a fallen place and the mystery of what happened to it. Expect faded grandeur, quiet melancholy, and a story pieced together from what was left behind: rooms, objects, scraps of writing. Some things will be beautiful and some dangerous, and the empty kingdom is rarely as empty as it looks.</p>
+
+<div class="note">Want the full details? See the <a href="index.html">Player's Guide</a>. You don't need it to play a test run, though: the GM will tell you anything your character would know.</div>
+
+<footer>Neyrith · playtest primer · drawn from the Player's Guide</footer>
+</div>
+</body>
+</html>
